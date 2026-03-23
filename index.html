@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nasyana Social Concept Board</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero__brand">
+          <div class="hero__logo-wrap">
+            <img
+              class="hero__logo"
+              src="https://www.svgrepo.com/show/530617/air-ticket.svg"
+              alt="Nasyana logo"
+            />
+          </div>
+          <div>
+            <p class="eyebrow">Social concept board</p>
+            <h1>Nasyana</h1>
+            <p class="hero__summary">
+              Modern, bold, energetic social concepts for travelers, holiday goers,
+              and adventure seekers.
+            </p>
+          </div>
+        </div>
+
+        <div class="hero__meta">
+          <div class="meta-card">
+            <span class="meta-label">Industry</span>
+            <strong>Travel &amp; Ticketing</strong>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">Formats</span>
+            <strong>1:1 &amp; 4:5</strong>
+          </div>
+          <div class="meta-card meta-card--palette">
+            <span class="meta-label">Brand palette</span>
+            <div class="palette">
+              <span class="swatch" style="--swatch:#E53935"></span>
+              <span class="swatch" style="--swatch:#43A047"></span>
+              <span class="swatch" style="--swatch:#1E88E5"></span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="toolbar">
+        <div>
+          <p class="toolbar__label">Filter by variety</p>
+          <div class="filters" id="filters"></div>
+        </div>
+        <div class="toolbar__stats" id="boardStats"></div>
+      </section>
+
+      <main>
+        <section class="post-grid" id="postGrid" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <template id="postCardTemplate">
+      <article class="post-card">
+        <div class="mockup-shell">
+          <div class="ratio-badge"></div>
+          <div class="mockup"></div>
+        </div>
+
+        <div class="post-card__body">
+          <div class="post-card__header">
+            <div>
+              <p class="post-variety"></p>
+              <h2 class="post-title"></h2>
+            </div>
+            <button class="copy-btn" type="button">Copy text</button>
+          </div>
+
+          <div class="post-copy-group">
+            <div>
+              <span class="label">Concept</span>
+              <p class="post-concept"></p>
+            </div>
+            <div>
+              <span class="label">Visual direction</span>
+              <p class="post-visual"></p>
+            </div>
+            <div>
+              <span class="label">Caption</span>
+              <p class="post-copy"></p>
+            </div>
+          </div>
+
+          <div class="post-card__footer">
+            <span class="cta-pill"></span>
+            <span class="post-id"></span>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
